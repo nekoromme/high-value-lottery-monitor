@@ -40,8 +40,13 @@ jobs:
                   break
               page += 1
 
+          # 廃止済みで定期実行の維持が不要なリポジトリは警告対象から外す。
+          retired_repositories = {"nekoromme/tcg-cross-search"}
           warnings = []
           for repo in repos:
+              if repo["full_name"].casefold() in retired_repositories:
+                  print(f"{repo['full_name']}: 廃止済みのため監視対象外")
+                  continue
               if repo.get("archived") or repo.get("fork") or repo.get("private"):
                   continue
               pushed_at = repo.get("pushed_at")
