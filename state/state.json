@@ -26,7 +26,7 @@
       "first_seen_at": "2026-12-25T15:04:54.093558+09:00",
       "form_notified": false,
       "form_url": null,
-      "last_seen_at": "2026-12-26T22:09:18.849693+09:00",
+      "last_seen_at": "2026-12-27T06:52:44.676273+09:00",
       "model_name": "RICOH GR IV",
       "period_text": "2027年1月6日(水)正午~1月8日(金)正午",
       "price_yen": 211800,
@@ -76,7 +76,7 @@
       "first_seen_at": "2026-11-27T06:35:42.772850+09:00",
       "form_notified": true,
       "form_url": "https://forms.gle/hiuvJrrStmFJWZN76",
-      "last_seen_at": "2026-12-26T22:09:18.849693+09:00",
+      "last_seen_at": "2026-12-27T06:52:44.676273+09:00",
       "model_name": "RICOH GR IIIx",
       "period_text": null,
       "price_yen": 155400,
@@ -93,7 +93,7 @@
       "first_seen_at": "2026-11-27T06:35:42.772850+09:00",
       "form_notified": true,
       "form_url": "https://forms.gle/trKRqfu4Ze4HYVqq7",
-      "last_seen_at": "2026-12-26T22:09:18.849693+09:00",
+      "last_seen_at": "2026-12-27T06:52:44.676273+09:00",
       "model_name": "RICOH GR IIIx Urban Edition",
       "period_text": null,
       "price_yen": 163200,
@@ -244,7 +244,7 @@
       "first_seen_at": "2026-11-27T06:35:42.772850+09:00",
       "form_notified": true,
       "form_url": "https://forms.gle/wwd9JsaR4cGHB6ry7",
-      "last_seen_at": "2026-12-26T22:09:18.849693+09:00",
+      "last_seen_at": "2026-12-27T06:52:44.676273+09:00",
       "model_name": "RICOH GR IIIx HDF",
       "period_text": null,
       "price_yen": 168800,
@@ -295,7 +295,7 @@
       "first_seen_at": "2026-12-25T15:04:54.093558+09:00",
       "form_notified": false,
       "form_url": null,
-      "last_seen_at": "2026-12-26T22:09:18.849693+09:00",
+      "last_seen_at": "2026-12-27T06:52:44.676273+09:00",
       "model_name": "RICOH GR IV HDF",
       "period_text": "2027年1月6日(水)正午~1月8日(金)正午",
       "price_yen": 222000,
@@ -452,7 +452,7 @@
       "starts_at": "2026-08-24T12:00:00+09:00"
     }
   },
-  "last_success_at": "2026-12-26T22:09:18.849693+09:00",
+  "last_success_at": "2026-12-27T06:52:44.676273+09:00",
   "source_health": {
     "https://ricohimagingstore.com/Form/Product/ProductDetail.aspx?cat=002010&pid=S0001580&shop=0": {
       "alert_sent": false,
@@ -464,19 +464,19 @@
       "alert_sent": false,
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success_at": "2026-12-26T22:09:18.849693+09:00"
+      "last_success_at": "2026-12-27T06:52:44.676273+09:00"
     },
     "https://ricohimagingstore.com/Form/Product/ProductDetail.aspx?pid=S0001281&shop=0": {
       "alert_sent": false,
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success_at": "2026-12-26T22:09:18.849693+09:00"
+      "last_success_at": "2026-12-27T06:52:44.676273+09:00"
     },
     "https://ricohimagingstore.com/Form/Product/ProductDetail.aspx?pid=S0015284&shop=0": {
       "alert_sent": false,
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success_at": "2026-12-26T22:09:18.849693+09:00"
+      "last_success_at": "2026-12-27T06:52:44.676273+09:00"
     },
     "https://ricohimagingstore.com/Form/Product/ProductDetail.aspx?shop=0&pid=S0001156": {
       "alert_sent": false,
@@ -500,19 +500,19 @@
       "alert_sent": false,
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success_at": "2026-12-26T22:09:18.849693+09:00"
+      "last_success_at": "2026-12-27T06:52:44.676273+09:00"
     },
     "https://ricohimagingstore.com/Form/Product/ProductDetail.aspx?shop=0&pid=S0001566&cat=002010": {
       "alert_sent": false,
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success_at": "2026-12-26T22:09:18.849693+09:00"
+      "last_success_at": "2026-12-27T06:52:44.676273+09:00"
     },
     "https://ricohimagingstore.com/Form/Product/ProductDetail.aspx?shop=0&pid=S0001580&cat=002010": {
       "alert_sent": false,
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success_at": "2026-12-26T22:09:18.849693+09:00"
+      "last_success_at": "2026-12-27T06:52:44.676273+09:00"
     },
     "https://ricohimagingstore.com/Form/Product/ProductDetail.aspx?shop=0&pid=S0015284": {
       "alert_sent": false,
@@ -525,7 +525,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T06:39:03.811316+09:00",
-      "last_success_at": "2026-12-26T22:09:18.849693+09:00"
+      "last_success_at": "2026-12-27T06:52:44.676273+09:00"
     }
   },
   "version": 1
